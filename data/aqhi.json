@@ -4,8 +4,8 @@
   "sourcePage": "https://data.gov.hk/tc-data/dataset/hk-epd-airteam-past24hr-aqhi-of-individual-air-quality-monitoring-stations",
   "provider": "Environmental Protection Department",
   "timezone": "Asia/Hong_Kong",
-  "reportTime": "2026-11-30T05:30:00+08:00",
-  "fetchedAt": "2026-11-30T05:51:07+08:00",
+  "reportTime": "2026-11-30T11:30:00+08:00",
+  "fetchedAt": "2026-11-30T11:33:37+08:00",
   "title": "Environmental Protection Department - AQHI",
   "stations": [
     {
@@ -15,13 +15,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -36,7 +36,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -54,42 +54,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -194,6 +158,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -207,13 +207,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -228,7 +228,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -246,42 +246,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -389,6 +353,42 @@
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
         }
       ]
     },
@@ -399,7 +399,7 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -420,7 +420,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -438,42 +438,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -578,6 +542,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -591,13 +591,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -612,7 +612,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -630,42 +630,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -770,6 +734,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -783,13 +783,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
-        "aqhi": "4",
-        "value": 4,
+        "time": "2026-11-30T11:00:00+08:00",
+        "aqhi": "5",
+        "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-29T21:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -804,17 +804,17 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
           "band": "moderate"
         }
       ],
       "highHours": 0,
       "notes": [
         {
-          "zh": "與上一小時相同。",
-          "en": "Same as the previous hour."
+          "zh": "較上一小時上升（4 → 5）。",
+          "en": "Up from the previous hour (4 → 5)."
         },
         {
           "zh": "過去 24 小時沒有高、甚高或嚴重讀數。",
@@ -822,42 +822,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -964,6 +928,42 @@
           "time": "2026-11-30T05:00:00+08:00",
           "aqhi": "4",
           "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
           "band": "moderate"
         }
       ]
@@ -975,13 +975,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -996,7 +996,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -1005,8 +1005,8 @@
       "highHours": 0,
       "notes": [
         {
-          "zh": "與上一小時相同。",
-          "en": "Same as the previous hour."
+          "zh": "較上一小時上升（4 → 5）。",
+          "en": "Up from the previous hour (4 → 5)."
         },
         {
           "zh": "過去 24 小時沒有高、甚高或嚴重讀數。",
@@ -1014,42 +1014,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -1154,6 +1118,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -1167,7 +1167,7 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "4",
         "value": 4,
         "band": "moderate"
@@ -1197,8 +1197,8 @@
       "highHours": 0,
       "notes": [
         {
-          "zh": "較上一小時下跌（5 → 4）。",
-          "en": "Down from the previous hour (5 → 4)."
+          "zh": "與上一小時相同。",
+          "en": "Same as the previous hour."
         },
         {
           "zh": "過去 24 小時沒有高、甚高或嚴重讀數。",
@@ -1206,42 +1206,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -1349,6 +1313,42 @@
           "aqhi": "4",
           "value": 4,
           "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
         }
       ]
     },
@@ -1359,13 +1359,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -1380,7 +1380,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -1399,42 +1399,6 @@
       ],
       "hours": [
         {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
           "value": 4,
@@ -1541,6 +1505,42 @@
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
         }
       ]
     },
@@ -1551,7 +1551,7 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "4",
         "value": 4,
         "band": "moderate"
@@ -1572,7 +1572,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "4",
           "value": 4,
           "band": "moderate"
@@ -1590,42 +1590,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "3",
@@ -1730,6 +1694,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "4",
           "value": 4,
           "band": "moderate"
@@ -1743,13 +1743,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -1764,7 +1764,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -1782,42 +1782,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -1922,6 +1886,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -1935,13 +1935,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
-        "aqhi": "5",
-        "value": 5,
+        "time": "2026-11-30T11:00:00+08:00",
+        "aqhi": "4",
+        "value": 4,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T08:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -1956,199 +1956,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        }
-      ],
-      "highHours": 0,
-      "notes": [
-        {
-          "zh": "較上一小時上升（4 → 5）。",
-          "en": "Up from the previous hour (4 → 5)."
-        },
-        {
-          "zh": "過去 24 小時沒有高、甚高或嚴重讀數。",
-          "en": "No High, Very High, or Serious reading in the past 24 hours."
-        }
-      ],
-      "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T12:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T13:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T14:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T15:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T16:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T17:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T18:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T19:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T20:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T21:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T22:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T23:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T00:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T01:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T02:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T03:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T04:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T05:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        }
-      ]
-    },
-    {
-      "id": "tai-po",
-      "nameEn": "Tai Po",
-      "nameZh": "大埔",
-      "type": "general",
-      "typeRaw": "General Stations",
-      "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
-        "aqhi": "5",
-        "value": 5,
-        "band": "moderate"
-      },
-      "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
-        "aqhi": "5",
-        "value": 5,
-        "band": "moderate"
-      },
-      "dailyMax": [
-        {
-          "date": "2026-11-29",
-          "time": "2026-11-29T23:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T08:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -2167,41 +1975,197 @@
       ],
       "hours": [
         {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
+          "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "3",
           "value": 3,
           "band": "low"
         },
         {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
+          "time": "2026-11-29T13:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
         },
+        {
+          "time": "2026-11-29T14:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T15:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T16:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T17:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T18:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T19:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T20:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T21:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T22:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T23:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T00:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T01:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T02:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T03:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T04:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        }
+      ]
+    },
+    {
+      "id": "tai-po",
+      "nameEn": "Tai Po",
+      "nameZh": "大埔",
+      "type": "general",
+      "typeRaw": "General Stations",
+      "latest": {
+        "time": "2026-11-30T11:00:00+08:00",
+        "aqhi": "5",
+        "value": 5,
+        "band": "moderate"
+      },
+      "max24h": {
+        "time": "2026-11-30T11:00:00+08:00",
+        "aqhi": "5",
+        "value": 5,
+        "band": "moderate"
+      },
+      "dailyMax": [
+        {
+          "date": "2026-11-29",
+          "time": "2026-11-29T23:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        }
+      ],
+      "highHours": 0,
+      "notes": [
+        {
+          "zh": "較上一小時上升（4 → 5）。",
+          "en": "Up from the previous hour (4 → 5)."
+        },
+        {
+          "zh": "過去 24 小時沒有高、甚高或嚴重讀數。",
+          "en": "No High, Very High, or Serious reading in the past 24 hours."
+        }
+      ],
+      "hours": [
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -2306,6 +2270,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -2319,13 +2319,13 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -2340,199 +2340,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        }
-      ],
-      "highHours": 0,
-      "notes": [
-        {
-          "zh": "與上一小時相同。",
-          "en": "Same as the previous hour."
-        },
-        {
-          "zh": "過去 24 小時沒有高、甚高或嚴重讀數。",
-          "en": "No High, Very High, or Serious reading in the past 24 hours."
-        }
-      ],
-      "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T12:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T13:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T14:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T15:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T16:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T17:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T18:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T19:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T20:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T21:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T22:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-29T23:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T00:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T01:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T02:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T03:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T04:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "time": "2026-11-30T05:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        }
-      ]
-    },
-    {
-      "id": "north",
-      "nameEn": "North",
-      "nameZh": "北區",
-      "type": "general",
-      "typeRaw": "General Stations",
-      "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
-        "aqhi": "5",
-        "value": 5,
-        "band": "moderate"
-      },
-      "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
-        "aqhi": "5",
-        "value": 5,
-        "band": "moderate"
-      },
-      "dailyMax": [
-        {
-          "date": "2026-11-29",
-          "time": "2026-11-29T23:00:00+08:00",
-          "aqhi": "5",
-          "value": 5,
-          "band": "moderate"
-        },
-        {
-          "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -2551,41 +2359,197 @@
       ],
       "hours": [
         {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
+          "time": "2026-11-29T12:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
         },
         {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
+          "time": "2026-11-29T13:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
         },
         {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
+          "time": "2026-11-29T14:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
         },
         {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
+          "time": "2026-11-29T15:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
         },
         {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
+          "time": "2026-11-29T16:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
         },
         {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
+          "time": "2026-11-29T17:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
         },
+        {
+          "time": "2026-11-29T18:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T19:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T20:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T21:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T22:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-29T23:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T00:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T01:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T02:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T03:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T04:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        }
+      ]
+    },
+    {
+      "id": "north",
+      "nameEn": "North",
+      "nameZh": "北區",
+      "type": "general",
+      "typeRaw": "General Stations",
+      "latest": {
+        "time": "2026-11-30T11:00:00+08:00",
+        "aqhi": "5",
+        "value": 5,
+        "band": "moderate"
+      },
+      "max24h": {
+        "time": "2026-11-30T11:00:00+08:00",
+        "aqhi": "5",
+        "value": 5,
+        "band": "moderate"
+      },
+      "dailyMax": [
+        {
+          "date": "2026-11-29",
+          "time": "2026-11-29T23:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "date": "2026-11-30",
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        }
+      ],
+      "highHours": 0,
+      "notes": [
+        {
+          "zh": "較上一小時上升（4 → 5）。",
+          "en": "Up from the previous hour (4 → 5)."
+        },
+        {
+          "zh": "過去 24 小時沒有高、甚高或嚴重讀數。",
+          "en": "No High, Very High, or Serious reading in the past 24 hours."
+        }
+      ],
+      "hours": [
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "3",
@@ -2693,6 +2657,42 @@
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
         }
       ]
     },
@@ -2703,7 +2703,7 @@
       "type": "general",
       "typeRaw": "General Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "4",
         "value": 4,
         "band": "moderate"
@@ -2724,7 +2724,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "4",
           "value": 4,
           "band": "moderate"
@@ -2742,42 +2742,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "2",
-          "value": 2,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "3",
@@ -2882,6 +2846,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "4",
           "value": 4,
           "band": "moderate"
@@ -2895,13 +2895,13 @@
       "type": "roadside",
       "typeRaw": "Roadside Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -2916,7 +2916,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -2934,42 +2934,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -3074,6 +3038,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "4",
+          "value": 4,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -3087,13 +3087,13 @@
       "type": "roadside",
       "typeRaw": "Roadside Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -3108,7 +3108,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -3126,42 +3126,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -3266,6 +3230,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -3279,13 +3279,13 @@
       "type": "roadside",
       "typeRaw": "Roadside Stations",
       "latest": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
       },
       "max24h": {
-        "time": "2026-11-30T05:00:00+08:00",
+        "time": "2026-11-30T11:00:00+08:00",
         "aqhi": "5",
         "value": 5,
         "band": "moderate"
@@ -3300,7 +3300,7 @@
         },
         {
           "date": "2026-11-30",
-          "time": "2026-11-30T05:00:00+08:00",
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
@@ -3318,42 +3318,6 @@
         }
       ],
       "hours": [
-        {
-          "time": "2026-11-29T06:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T07:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T08:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T09:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T10:00:00+08:00",
-          "aqhi": "3",
-          "value": 3,
-          "band": "low"
-        },
-        {
-          "time": "2026-11-29T11:00:00+08:00",
-          "aqhi": "4",
-          "value": 4,
-          "band": "moderate"
-        },
         {
           "time": "2026-11-29T12:00:00+08:00",
           "aqhi": "4",
@@ -3458,6 +3422,42 @@
         },
         {
           "time": "2026-11-30T05:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T06:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T07:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T08:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T09:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T10:00:00+08:00",
+          "aqhi": "5",
+          "value": 5,
+          "band": "moderate"
+        },
+        {
+          "time": "2026-11-30T11:00:00+08:00",
           "aqhi": "5",
           "value": 5,
           "band": "moderate"
