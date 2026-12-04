@@ -2,36 +2,36 @@
   "schemaVersion": 1,
   "provider": "Hong Kong Observatory",
   "timezone": "Asia/Hong_Kong",
-  "fetchedAt": "2026-12-04T23:06:25+08:00",
+  "fetchedAt": "2026-12-05T06:37:42+08:00",
   "sources": {
     "current": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc",
     "warnings": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
     "forecast": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc"
   },
   "current": {
-    "updateTime": "2026-12-04T23:02:00+08:00",
-    "icon": 60,
-    "iconZh": "多雲",
-    "iconEn": "Cloudy",
+    "updateTime": "2026-12-05T06:02:00+08:00",
+    "icon": 62,
+    "iconZh": "微雨",
+    "iconEn": "Light Rain",
     "temperature": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 24,
+      "value": 23,
       "unit": "C",
-      "time": "2026-12-04T23:00:00+08:00",
-      "min": 23,
-      "max": 25
+      "time": "2026-12-05T06:00:00+08:00",
+      "min": 22,
+      "max": 24
     },
     "humidity": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 76,
+      "value": 89,
       "unit": "percent",
-      "time": "2026-12-04T23:00:00+08:00"
+      "time": "2026-12-05T06:00:00+08:00"
     },
     "rainfall": {
-      "startTime": "2026-12-04T21:45:00+08:00",
-      "endTime": "2026-12-04T22:45:00+08:00",
+      "startTime": "2026-12-05T04:45:00+08:00",
+      "endTime": "2026-12-05T05:45:00+08:00",
       "unit": "mm",
       "max": 0,
       "districtCount": 18,
@@ -45,9 +45,9 @@
   },
   "warnings": [],
   "forecast": {
-    "updateTime": "2026-12-04T16:50:00+08:00",
-    "generalSituationZh": "現時影響廣東沿岸的偏東氣流會在明日逐漸被一股潮濕的偏南氣流取代，週末至下週初該區早晚有薄霧，日間炎熱，亦有幾陣驟雨。一道冷鋒會在下週中期抵達華南，受隨後的東北季候風及雲雨帶影響，下週後期該區多雲有雨，天氣轉涼。",
-    "generalSituationEn": "The easterly airstream now affecting the coast of Guangdong will be replaced by a humid southerly airstream gradually tomorrow. It will be misty in the morning and at night over the region during the weekend to early next week. It will be hot during the day and there will also be a few showers. A cold front will reach southern China midweek next week. Under the influence of the associated northeast monsoon and a band of rain and clouds, it will be cloudy with rain and the weather will become cool over the region in the latter part of next week.",
+    "updateTime": "2026-12-05T00:00:00+08:00",
+    "generalSituationZh": "現時影響廣東沿岸的偏東氣流會在今日逐漸被一股潮濕的偏南氣流取代，未來兩三日該區早晚有薄霧，日間炎熱，亦有幾陣驟雨。一道冷鋒會在下週中期抵達華南，受隨後的東北季候風及雲雨帶影響，下週後期該區多雲有雨，天氣轉涼。",
+    "generalSituationEn": "The easterly airstream now affecting the coast of Guangdong will be replaced by a humid southerly airstream gradually today. It will be misty in the morning and at night over the region in the next couple of days. It will be hot during the day and there will also be a few showers. A cold front will reach southern China midweek next week. Under the influence of the associated northeast monsoon and a band of rain and clouds, it will be cloudy with rain and the weather will become cool over the region in the latter part of next week.",
     "days": [
       {
         "date": "2026-12-05",
