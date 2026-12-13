@@ -2,56 +2,51 @@
   "schemaVersion": 1,
   "provider": "Hong Kong Observatory",
   "timezone": "Asia/Hong_Kong",
-  "fetchedAt": "2026-12-12T16:51:47+08:00",
+  "fetchedAt": "2026-12-13T09:20:09+08:00",
   "sources": {
     "current": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc",
     "warnings": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
     "forecast": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc"
   },
   "current": {
-    "updateTime": "2026-12-12T16:02:00+08:00",
-    "icon": 62,
-    "iconZh": "微雨",
-    "iconEn": "Light Rain",
+    "updateTime": "2026-12-13T09:02:00+08:00",
+    "icon": 63,
+    "iconZh": "雨",
+    "iconEn": "Rain",
     "temperature": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 21,
+      "value": 23,
       "unit": "C",
-      "time": "2026-12-12T16:00:00+08:00",
-      "min": 19,
-      "max": 22
+      "time": "2026-12-13T09:00:00+08:00",
+      "min": 21,
+      "max": 25
     },
     "humidity": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 87,
+      "value": 93,
       "unit": "percent",
-      "time": "2026-12-12T16:00:00+08:00"
+      "time": "2026-12-13T09:00:00+08:00"
     },
     "rainfall": {
-      "startTime": "2026-12-12T14:45:00+08:00",
-      "endTime": "2026-12-12T15:45:00+08:00",
+      "startTime": "2026-12-13T07:45:00+08:00",
+      "endTime": "2026-12-13T08:45:00+08:00",
       "unit": "mm",
-      "max": 1,
+      "max": 19,
       "districtCount": 18,
       "leaders": [
         {
-          "placeZh": "荃灣",
-          "placeEn": "Tsuen Wan",
-          "value": 1
-        },
-        {
-          "placeZh": "黃大仙",
-          "placeEn": "Wong Tai Sin",
-          "value": 1
+          "placeZh": "離島區",
+          "placeEn": "Islands District",
+          "value": 19
         }
       ]
     },
     "uv": {
       "placeZh": "京士柏",
       "placeEn": "King's Park",
-      "value": 0.3,
+      "value": 0.2,
       "descZh": "低",
       "descEn": "low",
       "recordDescZh": "過去一小時",
@@ -64,25 +59,25 @@
   },
   "warnings": [],
   "forecast": {
-    "updateTime": "2026-12-12T16:30:00+08:00",
-    "generalSituationZh": "高空擾動會在明日為廣東帶來幾陣驟雨，部分地區雨勢較大及可能有雷暴。東北季候風會在明日稍後抵達華南，下週初該區天色稍為好轉，天氣較涼。受季候風持續影響，下週中後期廣東沿岸大致多雲，早晚清涼。預料一股強烈季候風補充會在下週末期間影響華南，該區氣溫顯著下降。",
-    "generalSituationEn": "Upper-air disturbances will bring a few showers to Guangdong tomorrow. Showers will be heavier in some areas with chance of thunderstorms. The northeast monsoon will reach southern China later tomorrow. The weather will improve slightly and it will be cooler over the region early next week. Under the persistent influence of the monsoon, it will be mainly cloudy, and cool in the morning and at night over the coast of Guangdong in the middle and latter parts of next week. An intense replenishment of the monsoon is expected to affect southern China over next weekend. Temperatures will fall appreciably over the region.",
+    "updateTime": "2026-12-13T07:50:00+08:00",
+    "generalSituationZh": "高空擾動會在今日為廣東帶來驟雨，部分地區雨勢較大及可能有雷暴。東北季候風會在今日稍後抵達華南，本週初該區天色稍為好轉，天氣較涼。受季候風持續影響，本週中後期廣東沿岸大致多雲，早晚清涼。預料一股強烈季候風補充會在週末期間影響華南，該區氣溫顯著下降。",
+    "generalSituationEn": "Upper-air disturbances will bring showers to Guangdong today. Showers will be heavier in some areas with chance of thunderstorms. The northeast monsoon will reach southern China later today. The weather will improve slightly and it will be cooler over the region early this week. Under the persistent influence of the monsoon, it will be mainly cloudy, and cool in the morning and at night over the coast of Guangdong in the middle and latter parts of this week. An intense replenishment of the monsoon is expected to affect southern China over the weekend. Temperatures will fall appreciably over the region.",
     "days": [
       {
         "date": "2026-12-13",
         "weekZh": "星期日",
         "weekEn": "Sunday",
-        "weatherZh": "大致多雲，有幾陣驟雨，能見度較低。初時部分地區雨勢較大及可能有雷暴。晚上氣溫下降。",
-        "weatherEn": "Mainly cloudy with a few showers. Visibility relatively low. Showers will be heavier in some areas with chance of thunderstorms at first. Temperatures will fall at night.",
-        "windZh": "東風4至5級，初時離岸間中6級，高地達8級。稍後漸轉北風4級。",
-        "windEn": "East force 4 to 5, occasionally force 6 offshore and up to force 8 on high ground at first. Becoming north force 4 later.",
-        "maxTemp": 23,
+        "weatherZh": "大致多雲，間中有驟雨。日間部分地區雨勢較大及可能有雷暴。晚上氣溫下降。",
+        "weatherEn": "Mainly cloudy with occasional showers. Showers will be heavier in some areas with chance of thunderstorms during the day. Temperatures will fall at night.",
+        "windZh": "東風4至5級，初時離岸間中6級，高地達7級。稍後漸轉北風4級。",
+        "windEn": "East force 4 to 5, occasionally force 6 offshore and up to force 7 on high ground at first. Becoming north force 4 later.",
+        "maxTemp": 24,
         "minTemp": 20,
-        "icon": 62,
-        "iconZh": "微雨",
-        "iconEn": "Light Rain",
-        "psrZh": "中",
-        "psrEn": "Medium"
+        "icon": 63,
+        "iconZh": "雨",
+        "iconEn": "Rain",
+        "psrZh": "中高",
+        "psrEn": "Medium High"
       },
       {
         "date": "2026-12-14",
@@ -178,7 +173,7 @@
         "iconZh": "涼",
         "iconEn": "Cool",
         "psrZh": "中",
-        "psrEn": "Medium Low"
+        "psrEn": "Medium"
       },
       {
         "date": "2026-12-20",
