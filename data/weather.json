@@ -2,14 +2,14 @@
   "schemaVersion": 1,
   "provider": "Hong Kong Observatory",
   "timezone": "Asia/Hong_Kong",
-  "fetchedAt": "2026-12-18T04:39:06+08:00",
+  "fetchedAt": "2026-12-18T08:48:53+08:00",
   "sources": {
     "current": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc",
     "warnings": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
     "forecast": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc"
   },
   "current": {
-    "updateTime": "2026-12-18T04:02:00+08:00",
+    "updateTime": "2026-12-18T08:02:00+08:00",
     "icon": 62,
     "iconZh": "微雨",
     "iconEn": "Light Rain",
@@ -18,32 +18,34 @@
       "placeEn": "Hong Kong Observatory",
       "value": 20,
       "unit": "C",
-      "time": "2026-12-18T04:00:00+08:00",
-      "min": 16,
+      "time": "2026-12-18T08:00:00+08:00",
+      "min": 17,
       "max": 21
     },
     "humidity": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 91,
+      "value": 92,
       "unit": "percent",
-      "time": "2026-12-18T04:00:00+08:00"
+      "time": "2026-12-18T08:00:00+08:00"
     },
     "rainfall": {
-      "startTime": "2026-12-18T02:45:00+08:00",
-      "endTime": "2026-12-18T03:45:00+08:00",
+      "startTime": "2026-12-18T06:45:00+08:00",
+      "endTime": "2026-12-18T07:45:00+08:00",
       "unit": "mm",
-      "max": 1,
+      "max": 0,
       "districtCount": 18,
-      "leaders": [
-        {
-          "placeZh": "荃灣",
-          "placeEn": "Tsuen Wan",
-          "value": 1
-        }
-      ]
+      "leaders": []
     },
-    "uv": null,
+    "uv": {
+      "placeZh": "京士柏",
+      "placeEn": "King's Park",
+      "value": 0,
+      "descZh": "低",
+      "descEn": "low",
+      "recordDescZh": "過去一小時",
+      "recordDescEn": "During the past hour"
+    },
     "messageZh": "",
     "messageEn": "",
     "cycloneMessageZh": "",
@@ -51,7 +53,7 @@
   },
   "warnings": [],
   "forecast": {
-    "updateTime": "2026-12-18T00:50:00+08:00",
+    "updateTime": "2026-12-18T07:50:00+08:00",
     "generalSituationZh": "東北季候風會在今日繼續影響廣東沿岸，同時一道廣闊雲帶會為該區帶來幾陣雨。預料一道冷鋒會在星期六橫過華南沿岸，該區氣溫顯著下降及有雨。受隨後的強烈冬季季候風影響，下週初華南寒冷、天晴及乾燥。隨著季候風稍為緩和，下週中期廣東氣溫回升，但早上仍然相當清涼。受東北季候風持續影響，下週後期該區早晚仍然清涼。",
     "generalSituationEn": "The northeast monsoon will continue to affect the coast of Guangdong today. Meanwhile, a broad band of clouds will bring a few rain patches to the region. A cold front is expected to move across the coast of southern China on Saturday. Temperatures will fall appreciably with rain over the region. Under the influence of the associated intense winter monsoon, it will be cold, fine and dry over southern China early next week. With the monsoon moderating slightly, temperatures will rise over Guangdong midweek next week, but it will still be rather cool in the morning. Under the persistent influence of the northeast monsoon, it will still be cool in the morning and at night over the region in the latter part of next week.",
     "days": [
@@ -59,15 +61,15 @@
         "date": "2026-12-18",
         "weekZh": "星期五",
         "weekEn": "Friday",
-        "weatherZh": "大致多雲，有幾陣雨，初時部分地區雨勢較為頻密。",
-        "weatherEn": "Mainly cloudy with a few rain patches. Rain will be more frequent in some areas at first.",
+        "weatherZh": "多雲，有幾陣雨。",
+        "weatherEn": "Cloudy with a few rain patches.",
         "windZh": "東至東北風4至5級，初時離岸及高地間中6級。",
         "windEn": "East to northeast force 4 to 5, occasionally force 6 offshore and on high ground at first.",
         "maxTemp": 22,
         "minTemp": 19,
-        "icon": 63,
-        "iconZh": "雨",
-        "iconEn": "Rain",
+        "icon": 62,
+        "iconZh": "微雨",
+        "iconEn": "Light Rain",
         "psrZh": "中",
         "psrEn": "Medium"
       },
