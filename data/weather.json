@@ -2,42 +2,50 @@
   "schemaVersion": 1,
   "provider": "Hong Kong Observatory",
   "timezone": "Asia/Hong_Kong",
-  "fetchedAt": "2026-12-24T07:16:45+08:00",
+  "fetchedAt": "2026-12-24T11:29:41+08:00",
   "sources": {
     "current": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc",
     "warnings": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
     "forecast": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc"
   },
   "current": {
-    "updateTime": "2026-12-24T07:02:00+08:00",
+    "updateTime": "2026-12-24T11:02:00+08:00",
     "icon": 51,
     "iconZh": "間有陽光",
     "iconEn": "Sunny Periods",
     "temperature": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 20,
+      "value": 23,
       "unit": "C",
-      "time": "2026-12-24T07:00:00+08:00",
-      "min": 17,
-      "max": 21
+      "time": "2026-12-24T11:00:00+08:00",
+      "min": 20,
+      "max": 25
     },
     "humidity": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 82,
+      "value": 64,
       "unit": "percent",
-      "time": "2026-12-24T07:00:00+08:00"
+      "time": "2026-12-24T11:00:00+08:00"
     },
     "rainfall": {
-      "startTime": "2026-12-24T05:45:00+08:00",
-      "endTime": "2026-12-24T06:45:00+08:00",
+      "startTime": "2026-12-24T09:45:00+08:00",
+      "endTime": "2026-12-24T10:45:00+08:00",
       "unit": "mm",
       "max": 0,
       "districtCount": 18,
       "leaders": []
     },
-    "uv": null,
+    "uv": {
+      "placeZh": "京士柏",
+      "placeEn": "King's Park",
+      "value": 3,
+      "descZh": "中等",
+      "descEn": "moderate",
+      "recordDescZh": "過去一小時",
+      "recordDescEn": "During the past hour"
+    },
     "messageZh": "",
     "messageEn": "",
     "cycloneMessageZh": "",
@@ -45,20 +53,20 @@
   },
   "warnings": [],
   "forecast": {
-    "updateTime": "2026-12-24T01:50:00+08:00",
-    "generalSituationZh": "受偏東氣流影響，今日廣東沿岸日間溫暖。而一道冷鋒會在聖誕節初時橫過華南沿岸，隨後該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末至下週初為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。",
-    "generalSituationEn": "Under the influence of the easterly airstream, it will be warm during the day over the coast of Guangdong today. A cold front will move across the coast of southern China at first on Christmas Day, winds will strengthen from the north afterwards and temperatures will fall appreciably over the region. The associated intense winter monsoon will bring cold weather to Guangdong during the weekend to early next week. It will be very cold over inland areas, and generally fine and dry over the coastal areas. With the monsoon moderating, temperatures will rise over southern China midweek next week.",
+    "updateTime": "2026-12-24T09:50:00+08:00",
+    "generalSituationZh": "廣東沿岸今日日間溫暖。而一道冷鋒會在聖誕節初時橫過華南沿岸，隨後該區北風增強，氣溫顯著下降。與其相關的強烈冬季季候風會在週末至下週初為廣東帶來寒冷的天氣，內陸地區嚴寒，沿岸地區普遍晴朗及乾燥。隨著季候風緩和，下週中期華南氣溫回升。",
+    "generalSituationEn": "It will be warm during the day over the coast of Guangdong today. A cold front will move across the coast of southern China at first on Christmas Day, winds will strengthen from the north afterwards and temperatures will fall appreciably over the region. The associated intense winter monsoon will bring cold weather to Guangdong during the weekend to early next week. It will be very cold over inland areas, and generally fine and dry over the coastal areas. With the monsoon moderating, temperatures will rise over southern China midweek next week.",
     "days": [
       {
         "date": "2026-12-24",
         "weekZh": "星期四",
         "weekEn": "Thursday",
-        "weatherZh": "早晚部分時間多雲，日間大致天晴。",
-        "weatherEn": "Cloudy periods in the morning and at night. Mainly fine during the day.",
+        "weatherZh": "大致天晴。",
+        "weatherEn": "Mainly fine.",
         "windZh": "東至東北風2至3級。",
         "windEn": "East to northeast force 2 to 3.",
-        "maxTemp": 23,
-        "minTemp": 19,
+        "maxTemp": 24,
+        "minTemp": 20,
         "icon": 51,
         "iconZh": "間有陽光",
         "iconEn": "Sunny Periods",
