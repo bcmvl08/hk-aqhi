@@ -2,52 +2,44 @@
   "schemaVersion": 1,
   "provider": "Hong Kong Observatory",
   "timezone": "Asia/Hong_Kong",
-  "fetchedAt": "2026-12-26T16:49:27+08:00",
+  "fetchedAt": "2026-12-26T23:46:27+08:00",
   "sources": {
     "current": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc",
     "warnings": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
     "forecast": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc"
   },
   "current": {
-    "updateTime": "2026-12-26T16:31:00+08:00",
-    "icon": 60,
-    "iconZh": "多雲",
-    "iconEn": "Cloudy",
+    "updateTime": "2026-12-26T23:02:00+08:00",
+    "icon": 76,
+    "iconZh": "大致多雲",
+    "iconEn": "Mainly Cloudy",
     "temperature": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 12,
+      "value": 11,
       "unit": "C",
-      "time": "2026-12-26T16:00:00+08:00",
-      "min": 10,
-      "max": 13
+      "time": "2026-12-26T23:00:00+08:00",
+      "min": 9,
+      "max": 12
     },
     "humidity": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 38,
+      "value": 36,
       "unit": "percent",
-      "time": "2026-12-26T16:00:00+08:00"
+      "time": "2026-12-26T23:00:00+08:00"
     },
     "rainfall": {
-      "startTime": "2026-12-26T14:45:00+08:00",
-      "endTime": "2026-12-26T15:45:00+08:00",
+      "startTime": "2026-12-26T21:45:00+08:00",
+      "endTime": "2026-12-26T22:45:00+08:00",
       "unit": "mm",
       "max": 0,
       "districtCount": 18,
       "leaders": []
     },
-    "uv": {
-      "placeZh": "京士柏",
-      "placeEn": "King's Park",
-      "value": 0.8,
-      "descZh": "低",
-      "descEn": "low",
-      "recordDescZh": "過去一小時",
-      "recordDescEn": "During the past hour"
-    },
-    "messageZh": "強烈季候風信號現正生效。 天文台在下午4時30分發出霜凍警告。 火災危險警告為紅色，表示火災危險性極高。 寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。",
-    "messageEn": "The Strong Monsoon Signal has been issued. The Frost Warning was issued at 4:30 p.m. The Fire Danger Warning is Red and the fire risk is extreme. The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm.",
+    "uv": null,
+    "messageZh": "強烈季候風信號現正生效。 霜凍警告現正生效。 火災危險警告為紅色，表示火災危險性極高。 寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。",
+    "messageEn": "The Strong Monsoon Signal has been issued. The Frost Warning has been issued. The Fire Danger Warning is Red and the fire risk is extreme. The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm.",
     "cycloneMessageZh": "",
     "cycloneMessageEn": ""
   },
@@ -106,7 +98,7 @@
     }
   ],
   "forecast": {
-    "updateTime": "2026-12-26T16:30:00+08:00",
+    "updateTime": "2026-12-26T23:20:00+08:00",
     "generalSituationZh": "受強烈冬季季候風的持續影響，未來一兩日廣東沿岸早晚寒冷，內陸地區嚴寒，天氣普遍晴朗及非常乾燥。隨著季候風緩和，下週中期華南氣溫回升，該區雲量增多。預料另一股季候風會在下星期五抵達華南，該區氣溫再度下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
     "generalSituationEn": "Under the persistent influence of an intense winter monsoon, it will be cold in the morning and at night over the coast of Guangdong in the next couple of days. The weather will be very cold over inland areas. It will be generally fine and very dry. With the monsoon moderating, temperatures will rise over southern China midweek next week. It will be cloudier over the region. Another surge of the monsoon is expected to reach southern China next Friday, temperatures will fall again over the region. The weather will be rather cool in the morning and at night over the coast of Guangdong over the weekend. It will be cold over inland areas.",
     "days": [
@@ -114,8 +106,8 @@
         "date": "2026-12-27",
         "weekZh": "星期日",
         "weekEn": "Sunday",
-        "weatherZh": "早上寒冷，漸轉天晴。天氣非常乾燥。",
-        "weatherEn": "Cold and becoming fine in the morning. It will be very dry.",
+        "weatherZh": "早上寒冷。漸轉天晴，天氣非常乾燥。",
+        "weatherEn": "Cold in the morning. Very dry and becoming fine.",
         "windZh": "北至東北風4至5級，初時離岸6級，高地達8級。",
         "windEn": "North to northeast force 4 to 5, force 6 offshore and up to force 8 on high ground at first.",
         "maxTemp": 15,
