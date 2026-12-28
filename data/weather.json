@@ -2,44 +2,52 @@
   "schemaVersion": 1,
   "provider": "Hong Kong Observatory",
   "timezone": "Asia/Hong_Kong",
-  "fetchedAt": "2026-12-28T06:59:24+08:00",
+  "fetchedAt": "2026-12-28T10:58:10+08:00",
   "sources": {
     "current": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=rhrread&lang=tc",
     "warnings": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=warnsum&lang=tc",
     "forecast": "https://data.weather.gov.hk/weatherAPI/opendata/weather.php?dataType=fnd&lang=tc"
   },
   "current": {
-    "updateTime": "2026-12-28T06:02:00+08:00",
-    "icon": 51,
-    "iconZh": "間有陽光",
-    "iconEn": "Sunny Periods",
+    "updateTime": "2026-12-28T10:02:00+08:00",
+    "icon": 52,
+    "iconZh": "短暫陽光",
+    "iconEn": "Sunny Intervals",
     "temperature": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 13,
+      "value": 14,
       "unit": "C",
-      "time": "2026-12-28T06:00:00+08:00",
-      "min": 9,
-      "max": 14
+      "time": "2026-12-28T10:00:00+08:00",
+      "min": 11,
+      "max": 15
     },
     "humidity": {
       "placeZh": "香港天文台",
       "placeEn": "Hong Kong Observatory",
-      "value": 47,
+      "value": 45,
       "unit": "percent",
-      "time": "2026-12-28T06:00:00+08:00"
+      "time": "2026-12-28T10:00:00+08:00"
     },
     "rainfall": {
-      "startTime": "2026-12-28T04:45:00+08:00",
-      "endTime": "2026-12-28T05:45:00+08:00",
+      "startTime": "2026-12-28T08:45:00+08:00",
+      "endTime": "2026-12-28T09:45:00+08:00",
       "unit": "mm",
       "max": 0,
       "districtCount": 18,
       "leaders": []
     },
-    "uv": null,
-    "messageZh": "霜凍警告現正生效。 火災危險警告為紅色，表示火災危險性極高。 寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。",
-    "messageEn": "The Frost Warning has been issued. The Fire Danger Warning is Red and the fire risk is extreme. The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm.",
+    "uv": {
+      "placeZh": "京士柏",
+      "placeEn": "King's Park",
+      "value": 0.6,
+      "descZh": "低",
+      "descEn": "low",
+      "recordDescZh": "過去一小時",
+      "recordDescEn": "During the past hour"
+    },
+    "messageZh": "火災危險警告為紅色，表示火災危險性極高。 寒冷天氣警告現正生效，天氣寒冷可能影響健康，市民應小心保暖。",
+    "messageEn": "The Fire Danger Warning is Red and the fire risk is extreme. The Cold Weather Warning is now in force. Cold weather might cause adverse health effects. Members of the public should take care to keep warm.",
     "cycloneMessageZh": "",
     "cycloneMessageEn": ""
   },
@@ -69,23 +77,10 @@
       "actionCode": "REISSUE",
       "issueTime": "2026-12-25T16:20:00+08:00",
       "updateTime": "2026-12-28T06:00:00+08:00"
-    },
-    {
-      "key": "WFROST",
-      "code": "WFROST",
-      "kind": "cold",
-      "level": "alert",
-      "nameZh": "霜凍警告",
-      "nameEn": "Frost Warning",
-      "typeZh": "",
-      "typeEn": "",
-      "actionCode": "ISSUE",
-      "issueTime": "2026-12-27T16:30:00+08:00",
-      "updateTime": "2026-12-27T16:30:00+08:00"
     }
   ],
   "forecast": {
-    "updateTime": "2026-12-28T02:50:00+08:00",
+    "updateTime": "2026-12-28T09:50:00+08:00",
     "generalSituationZh": "冬季季候風會在今日繼續為廣東帶來寒冷及乾燥的天氣。隨著季候風緩和及一道雲帶逐漸覆蓋沿岸地區，未來兩三日該區氣溫回升及雲量增多。預料另一股季候風會在元旦抵達華南，該區氣溫下降，週末期間廣東沿岸早晚相當清涼，內陸地區寒冷。",
     "generalSituationEn": "The winter monsoon will continue to bring cold and dry weather to Guangdong today. With the monsoon moderating and a band of clouds covering the coastal areas gradually, temperatures will rise and it will be cloudier over the region in the next couple of days. Another surge of the monsoon is expected to reach southern China on New Year's Day, temperatures will fall over the region. It will be rather cool over the coast of Guangdong and cold over inland areas in the morning and at night during the weekend.",
     "days": [
@@ -93,12 +88,12 @@
         "date": "2026-12-28",
         "weekZh": "星期一",
         "weekEn": "Monday",
-        "weatherZh": "早上寒冷。初時非常乾燥。大致多雲。日間部分時間有陽光。",
-        "weatherEn": "Cold in the morning. Very dry at first. Mainly cloudy. Sunny periods during the day.",
-        "windZh": "北至東北風4級。",
-        "windEn": "North to northeast force 4.",
+        "weatherZh": "早上寒冷。大致多雲。日間短暫時間有陽光及非常乾燥。",
+        "weatherEn": "Cold in the morning. Mainly cloudy. Very dry with sunny intervals during the day.",
+        "windZh": "東北風4級。",
+        "windEn": "Northeast force 4.",
         "maxTemp": 17,
-        "minTemp": 11,
+        "minTemp": 12,
         "icon": 93,
         "iconZh": "冷",
         "iconEn": "Cold",
